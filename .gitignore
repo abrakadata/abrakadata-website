@@ -1,0 +1,7 @@
+# Files that should never be saved to this public repository
+.env
+.env.*
+*service-account*.json
+.firebase/
+firebase-debug.log
+node_modules/
